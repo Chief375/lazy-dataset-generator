@@ -105,6 +105,10 @@ Same ranges as the EDABench sweep script (`sweep.py`):
 
 `GRT_ALLOW_CONGESTION` is always on: congested runs are the ones the U-Net
 needs most, so LibreLane doesn't stop when global routing finds congestion.
+`GRT_OVERFLOW_ITERS` is 10 (LibreLane's default is 50): with congestion
+allowed, global routing keeps trying to clear it, single threaded, and took
+over 5 hours on the big designs. The label shows the congestion left after 10
+rounds.
 `RUN_ANTENNA_REPAIR` is always off: it sometimes crashes OpenROAD on congested
 runs, and antennas don't matter for the heatmaps.
 `RUN_POST_CTS_RESIZER_TIMING` is always off: it only adds hold buffers and

@@ -59,6 +59,11 @@ def sweep_parameter_variations(base: dict[str, Any], design_dir: Path) -> dict[s
     # Congested runs are the ones the U-Net needs most, so don't let LibreLane
     # stop when global routing finds congestion
     config["GRT_ALLOW_CONGESTION"] = True
+    # With congestion allowed, global routing keeps trying to clear it for up
+    # to 50 rounds, single threaded: 5+ hours on the big designs. 10 rounds
+    # keeps a run to a sensible time (the label then shows the congestion
+    # left after 10 rounds instead of 50)
+    config["GRT_OVERFLOW_ITERS"] = 10
     # Antenna repair reroutes nets after global routing and sometimes crashes
     # OpenROAD on congested runs (GRT-0183 heap underflow). Antennas don't
     # matter for the heatmaps.
