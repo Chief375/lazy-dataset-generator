@@ -1,0 +1,13 @@
+{
+  "DESIGN_NAME": "aes_pipelined_cipher_top",
+  "VERILOG_FILES": [
+    "dir::src/memocodeDesignContest2008/aesCorePipelined/aes_pipelined_cipher_top.v",
+    "dir::src/memocodeDesignContest2008/aesCorePipelined/aes_pipelined_key_expand_128.v",
+    "dir::src/memocodeDesignContest2008/aesCorePipelined/aes_pipelined_sbox.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

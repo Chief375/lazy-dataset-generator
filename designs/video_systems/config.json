@@ -1,0 +1,27 @@
+{
+  "DESIGN_NAME": "jpeg_encoder",
+  "VERILOG_FILES": [
+    "dir::src/common/dct/rtl/verilog/dct.v",
+    "dir::src/common/dct/rtl/verilog/dct_mac.v",
+    "dir::src/common/dct/rtl/verilog/dctu.v",
+    "dir::src/common/dct/rtl/verilog/dctub.v",
+    "dir::src/common/dct/rtl/verilog/fdct.v",
+    "dir::src/common/dct/rtl/verilog/zigzag.v",
+    "dir::src/common/jpeg/rtl/verilog/jpeg_encoder.v",
+    "dir::src/common/qnr/rtl/verilog/div_su.v",
+    "dir::src/common/qnr/rtl/verilog/div_uu.v",
+    "dir::src/common/qnr/rtl/verilog/jpeg_qnr.v",
+    "dir::src/common/run_length_coding/rtl/verilog/jpeg_rle.v",
+    "dir::src/common/run_length_coding/rtl/verilog/jpeg_rle1.v",
+    "dir::src/common/run_length_coding/rtl/verilog/jpeg_rzs.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/common/dct/rtl/verilog",
+    "dir::src/common/qnr/bench/verilog"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

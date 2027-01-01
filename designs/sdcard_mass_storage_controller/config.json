@@ -1,0 +1,27 @@
+{
+  "DESIGN_NAME": "sdc_controller",
+  "VERILOG_FILES": [
+    "dir::src/rtl/sdc_dma/verilog/sd_bd.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_clock_divider.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_cmd_master.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_cmd_serial_host.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_controller_wb.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_crc_16.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_crc_7.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_data_master.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_data_serial_host.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_fifo_rx_filler.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_fifo_tx_filler.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_rx_fifo.v",
+    "dir::src/rtl/sdc_dma/verilog/sd_tx_fifo.v",
+    "dir::src/rtl/sdc_dma/verilog/sdc_controller.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/sdc_dma/verilog"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

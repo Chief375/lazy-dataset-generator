@@ -1,0 +1,25 @@
+{
+  "DESIGN_NAME": "viterbi_tx_rx",
+  "VERILOG_FILES": [
+    "dir::src/rtl/ACS.v",
+    "dir::src/rtl/bmc/bmc000.v",
+    "dir::src/rtl/bmc/bmc001.v",
+    "dir::src/rtl/bmc/bmc010.v",
+    "dir::src/rtl/bmc/bmc011.v",
+    "dir::src/rtl/bmc/bmc100.v",
+    "dir::src/rtl/bmc/bmc101.v",
+    "dir::src/rtl/bmc/bmc110.v",
+    "dir::src/rtl/bmc/bmc111.v",
+    "dir::src/rtl/decoder.v",
+    "dir::src/rtl/encoder.v",
+    "dir::src/rtl/mem_1x1024.v",
+    "dir::src/rtl/mem_8x1024.v",
+    "dir::src/rtl/tbu.v",
+    "dir::src/rtl/viterbi_tx_rx.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

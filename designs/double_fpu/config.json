@@ -1,0 +1,17 @@
+{
+  "DESIGN_NAME": "fpu",
+  "VERILOG_FILES": [
+    "dir::src/fpu_add.v",
+    "dir::src/fpu_div.v",
+    "dir::src/fpu_double.v",
+    "dir::src/fpu_exceptions.v",
+    "dir::src/fpu_mul.v",
+    "dir::src/fpu_round.v",
+    "dir::src/fpu_sub.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

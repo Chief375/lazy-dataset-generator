@@ -1,0 +1,15 @@
+{
+  "DESIGN_NAME": "gpio_top",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/gpio_top.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/bench/verilog",
+    "dir::src/rtl/verilog"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

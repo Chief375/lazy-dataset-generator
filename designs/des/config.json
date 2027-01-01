@@ -1,0 +1,22 @@
+{
+  "DESIGN_NAME": "des3",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/common/crp.v",
+    "dir::src/rtl/verilog/common/sbox1.v",
+    "dir::src/rtl/verilog/common/sbox2.v",
+    "dir::src/rtl/verilog/common/sbox3.v",
+    "dir::src/rtl/verilog/common/sbox4.v",
+    "dir::src/rtl/verilog/common/sbox5.v",
+    "dir::src/rtl/verilog/common/sbox6.v",
+    "dir::src/rtl/verilog/common/sbox7.v",
+    "dir::src/rtl/verilog/common/sbox8.v",
+    "dir::src/rtl/verilog/perf_opt/des.v",
+    "dir::src/rtl/verilog/perf_opt/des3.v",
+    "dir::src/rtl/verilog/perf_opt/key_sel.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

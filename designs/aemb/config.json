@@ -1,0 +1,28 @@
+{
+  "DESIGN_NAME": "aeMB2_edk62",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/aeMB2_brcc.v",
+    "dir::src/rtl/verilog/aeMB2_bsft.v",
+    "dir::src/rtl/verilog/aeMB2_ctrl.v",
+    "dir::src/rtl/verilog/aeMB2_dparam.v",
+    "dir::src/rtl/verilog/aeMB2_dwbif.v",
+    "dir::src/rtl/verilog/aeMB2_edk62.v",
+    "dir::src/rtl/verilog/aeMB2_exec.v",
+    "dir::src/rtl/verilog/aeMB2_gprf.v",
+    "dir::src/rtl/verilog/aeMB2_iche.v",
+    "dir::src/rtl/verilog/aeMB2_intu.v",
+    "dir::src/rtl/verilog/aeMB2_iwbif.v",
+    "dir::src/rtl/verilog/aeMB2_memif.v",
+    "dir::src/rtl/verilog/aeMB2_mult.v",
+    "dir::src/rtl/verilog/aeMB2_pipe.v",
+    "dir::src/rtl/verilog/aeMB2_regs.v",
+    "dir::src/rtl/verilog/aeMB2_sparam.v",
+    "dir::src/rtl/verilog/aeMB2_tpsram.v",
+    "dir::src/rtl/verilog/aeMB2_xslif.v"
+  ],
+  "CLOCK_PORT": "sys_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

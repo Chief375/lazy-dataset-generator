@@ -1,0 +1,41 @@
+{
+  "DESIGN_NAME": "oc8051_top",
+  "VERILOG_FILES": [
+    "dir::src/asm/v/xram.v",
+    "dir::src/rtl/verilog/oc8051_acc.v",
+    "dir::src/rtl/verilog/oc8051_alu.v",
+    "dir::src/rtl/verilog/oc8051_alu_src_sel.v",
+    "dir::src/rtl/verilog/oc8051_b_register.v",
+    "dir::src/rtl/verilog/oc8051_comp.v",
+    "dir::src/rtl/verilog/oc8051_cy_select.v",
+    "dir::src/rtl/verilog/oc8051_decoder.v",
+    "dir::src/rtl/verilog/oc8051_divide.v",
+    "dir::src/rtl/verilog/oc8051_dptr.v",
+    "dir::src/rtl/verilog/oc8051_icache.v",
+    "dir::src/rtl/verilog/oc8051_indi_addr.v",
+    "dir::src/rtl/verilog/oc8051_int.v",
+    "dir::src/rtl/verilog/oc8051_memory_interface.v",
+    "dir::src/rtl/verilog/oc8051_multiply.v",
+    "dir::src/rtl/verilog/oc8051_ports.v",
+    "dir::src/rtl/verilog/oc8051_psw.v",
+    "dir::src/rtl/verilog/oc8051_ram_256x8_two_bist.v",
+    "dir::src/rtl/verilog/oc8051_ram_64x32_dual_bist.v",
+    "dir::src/rtl/verilog/oc8051_ram_top.v",
+    "dir::src/rtl/verilog/oc8051_sfr.v",
+    "dir::src/rtl/verilog/oc8051_sp.v",
+    "dir::src/rtl/verilog/oc8051_tc.v",
+    "dir::src/rtl/verilog/oc8051_tc2.v",
+    "dir::src/rtl/verilog/oc8051_top.v",
+    "dir::src/rtl/verilog/oc8051_uart.v",
+    "dir::src/rtl/verilog/oc8051_wb_iinterface.v",
+    "dir::src/syn/src/verilog/oc8051_ram.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

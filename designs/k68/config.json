@@ -1,0 +1,26 @@
+{
+  "DESIGN_NAME": "k68_soc",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/k68_cpu.v",
+    "dir::src/rtl/verilog/k68_decode.v",
+    "dir::src/rtl/verilog/k68_execute.v",
+    "dir::src/rtl/verilog/k68_fetch.v",
+    "dir::src/rtl/verilog/k68_load.v",
+    "dir::src/rtl/verilog/k68_prims.v",
+    "dir::src/rtl/verilog/k68_regbank.v",
+    "dir::src/rtl/verilog/k68_sasc.v",
+    "dir::src/rtl/verilog/k68_soc.v",
+    "dir::src/rtl/verilog/sasc/sasc_brg.v",
+    "dir::src/rtl/verilog/sasc/sasc_fifo4.v",
+    "dir::src/rtl/verilog/sasc/sasc_top.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog",
+    "dir::src/rtl/verilog/sasc"
+  ],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,19 @@
+{
+  "DESIGN_NAME": "Top_PipelinedCipher",
+  "VERILOG_FILES": [
+    "dir::src/rtl/AddRoundKey.v",
+    "dir::src/rtl/KeyExpantion.v",
+    "dir::src/rtl/MixColumns.v",
+    "dir::src/rtl/Round.v",
+    "dir::src/rtl/RoundKeyGen.v",
+    "dir::src/rtl/SBox.v",
+    "dir::src/rtl/ShiftRows.v",
+    "dir::src/rtl/SubBytes.v",
+    "dir::src/rtl/Top_PipelinedCipher.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

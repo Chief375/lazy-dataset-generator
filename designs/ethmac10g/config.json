@@ -1,0 +1,30 @@
+{
+  "DESIGN_NAME": "rxReceiveEngine",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/rx_engine/CRC32_D64.v",
+    "dir::src/rtl/verilog/rx_engine/CRC32_D8.v",
+    "dir::src/rtl/verilog/rx_engine/SwitchAsyncFIFO.v",
+    "dir::src/rtl/verilog/rx_engine/SwitchSyncFIFO.v",
+    "dir::src/rtl/verilog/rx_engine/counter.v",
+    "dir::src/rtl/verilog/rx_engine/rxCRC.v",
+    "dir::src/rtl/verilog/rx_engine/rxClkgen.v",
+    "dir::src/rtl/verilog/rx_engine/rxDAchecker.v",
+    "dir::src/rtl/verilog/rx_engine/rxDataPath.v",
+    "dir::src/rtl/verilog/rx_engine/rxLenTypChecker.v",
+    "dir::src/rtl/verilog/rx_engine/rxLinkFaultState.v",
+    "dir::src/rtl/verilog/rx_engine/rxNumCounter.v",
+    "dir::src/rtl/verilog/rx_engine/rxRSIO.v",
+    "dir::src/rtl/verilog/rx_engine/rxRSLayer.v",
+    "dir::src/rtl/verilog/rx_engine/rxReceiveEngine.v",
+    "dir::src/rtl/verilog/rx_engine/rxStatModule.v",
+    "dir::src/rtl/verilog/rx_engine/rxStateMachine.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog/rx_engine"
+  ],
+  "CLOCK_PORT": "rxclk_2x",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,18 @@
+{
+  "DESIGN_NAME": "altor32_lite",
+  "VERILOG_FILES": [
+    "dir::src/rtl/cpu/altor32_alu.v",
+    "dir::src/rtl/cpu/altor32_regfile_alt.v",
+    "dir::src/rtl/cpu/altor32_regfile_sim.v",
+    "dir::src/rtl/cpu/altor32_regfile_xil.v",
+    "dir::src/rtl/cpu_lite/altor32_lite.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/cpu_lite"
+  ],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

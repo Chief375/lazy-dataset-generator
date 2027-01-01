@@ -1,0 +1,5 @@
+dataset/
+failed/
+work/
+__pycache__/
+generate.log

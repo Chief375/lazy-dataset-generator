@@ -1,0 +1,26 @@
+{
+  "DESIGN_NAME": "jpeg_decode",
+  "VERILOG_FILES": [
+    "dir::src/src/jpeg_decode.v",
+    "dir::src/src/jpeg_decode_fsm.v",
+    "dir::src/src/jpeg_dht.v",
+    "dir::src/src/jpeg_dqt.v",
+    "dir::src/src/jpeg_haffuman.v",
+    "dir::src/src/jpeg_hm_decode.v",
+    "dir::src/src/jpeg_idct.v",
+    "dir::src/src/jpeg_idctb.v",
+    "dir::src/src/jpeg_idctx.v",
+    "dir::src/src/jpeg_idcty.v",
+    "dir::src/src/jpeg_regdata.v",
+    "dir::src/src/jpeg_ycbcr.v",
+    "dir::src/src/jpeg_ycbcr2rgb.v",
+    "dir::src/src/jpeg_ycbcr_mem.v",
+    "dir::src/src/jpeg_ziguzagu.v",
+    "dir::src/src/jpeg_ziguzagu_reg.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

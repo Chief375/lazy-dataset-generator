@@ -1,0 +1,25 @@
+{
+  "DESIGN_NAME": "wb_dma_top",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/wb_dma_ch_arb.v",
+    "dir::src/rtl/verilog/wb_dma_ch_pri_enc.v",
+    "dir::src/rtl/verilog/wb_dma_ch_rf.v",
+    "dir::src/rtl/verilog/wb_dma_ch_sel.v",
+    "dir::src/rtl/verilog/wb_dma_de.v",
+    "dir::src/rtl/verilog/wb_dma_inc30r.v",
+    "dir::src/rtl/verilog/wb_dma_pri_enc_sub.v",
+    "dir::src/rtl/verilog/wb_dma_rf.v",
+    "dir::src/rtl/verilog/wb_dma_top.v",
+    "dir::src/rtl/verilog/wb_dma_wb_if.v",
+    "dir::src/rtl/verilog/wb_dma_wb_mast.v",
+    "dir::src/rtl/verilog/wb_dma_wb_slv.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog"
+  ],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

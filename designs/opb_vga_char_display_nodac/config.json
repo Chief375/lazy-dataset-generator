@@ -1,0 +1,14 @@
+{
+  "DESIGN_NAME": "user_logic",
+  "VERILOG_FILES": [
+    "dir::src/s3e_vga_char_dev_v1_00_a/hdl/verilog/user_logic.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/s3e_vga_char_dev_v1_00_a/hdl/verilog"
+  ],
+  "CLOCK_PORT": "Bus2IP_Clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

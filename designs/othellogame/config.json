@@ -1,0 +1,23 @@
+{
+  "DESIGN_NAME": "reversi",
+  "VERILOG_FILES": [
+    "dir::src/rtl/RB_cnt.v",
+    "dir::src/rtl/b_move.v",
+    "dir::src/rtl/game_ai.v",
+    "dir::src/rtl/heuristics.v",
+    "dir::src/rtl/hvsync_gen.v",
+    "dir::src/rtl/memory_bram.v",
+    "dir::src/rtl/move_cell.v",
+    "dir::src/rtl/moves_map.v",
+    "dir::src/rtl/reversi.v",
+    "dir::src/rtl/rs232.v",
+    "dir::src/rtl/time_analysis.v",
+    "dir::src/rtl/vga_controller.v",
+    "dir::src/rtl/xy_calculate.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

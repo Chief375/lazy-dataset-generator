@@ -1,0 +1,37 @@
+{
+  "DESIGN_NAME": "ethmac",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/eth_clockgen.v",
+    "dir::src/rtl/verilog/eth_crc.v",
+    "dir::src/rtl/verilog/eth_fifo.v",
+    "dir::src/rtl/verilog/eth_maccontrol.v",
+    "dir::src/rtl/verilog/eth_macstatus.v",
+    "dir::src/rtl/verilog/eth_miim.v",
+    "dir::src/rtl/verilog/eth_outputcontrol.v",
+    "dir::src/rtl/verilog/eth_random.v",
+    "dir::src/rtl/verilog/eth_receivecontrol.v",
+    "dir::src/rtl/verilog/eth_register.v",
+    "dir::src/rtl/verilog/eth_registers.v",
+    "dir::src/rtl/verilog/eth_rxaddrcheck.v",
+    "dir::src/rtl/verilog/eth_rxcounters.v",
+    "dir::src/rtl/verilog/eth_rxethmac.v",
+    "dir::src/rtl/verilog/eth_rxstatem.v",
+    "dir::src/rtl/verilog/eth_shiftreg.v",
+    "dir::src/rtl/verilog/eth_spram_256x32.v",
+    "dir::src/rtl/verilog/eth_transmitcontrol.v",
+    "dir::src/rtl/verilog/eth_txcounters.v",
+    "dir::src/rtl/verilog/eth_txethmac.v",
+    "dir::src/rtl/verilog/eth_txstatem.v",
+    "dir::src/rtl/verilog/eth_wishbone.v",
+    "dir::src/rtl/verilog/ethmac.v",
+    "dir::src/rtl/verilog/xilinx_dist_ram_16x32.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

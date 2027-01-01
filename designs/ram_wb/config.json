@@ -1,0 +1,15 @@
+{
+  "DESIGN_NAME": "ram_wb",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/ram_wb.v",
+    "dir::src/rtl/verilog/wb_ram_sc_sw.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog"
+  ],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

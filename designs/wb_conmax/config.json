@@ -1,0 +1,21 @@
+{
+  "DESIGN_NAME": "wb_conmax_top",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/wb_conmax_arb.v",
+    "dir::src/rtl/verilog/wb_conmax_master_if.v",
+    "dir::src/rtl/verilog/wb_conmax_msel.v",
+    "dir::src/rtl/verilog/wb_conmax_pri_dec.v",
+    "dir::src/rtl/verilog/wb_conmax_pri_enc.v",
+    "dir::src/rtl/verilog/wb_conmax_rf.v",
+    "dir::src/rtl/verilog/wb_conmax_slave_if.v",
+    "dir::src/rtl/verilog/wb_conmax_top.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog"
+  ],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

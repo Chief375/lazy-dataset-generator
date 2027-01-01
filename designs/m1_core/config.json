@@ -1,0 +1,42 @@
+{
+  "DESIGN_NAME": "spartan3esk_top",
+  "VERILOG_FILES": [
+    "dir::src/hdl/rtl/m1_core/m1_alu.v",
+    "dir::src/hdl/rtl/m1_core/m1_core.v",
+    "dir::src/hdl/rtl/m1_core/m1_cpu.v",
+    "dir::src/hdl/rtl/m1_core/m1_div.v",
+    "dir::src/hdl/rtl/m1_core/m1_mmu.v",
+    "dir::src/hdl/rtl/m1_core/m1_mul.v",
+    "dir::src/hdl/rtl/spartan3esk_top/spartan3esk_top.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/async_fifo.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/ddr_clkgen.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/ddr_ctrl.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/ddr_init.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/ddr_pulse78.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/ddr_rpath.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/ddr_wpath.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/dpram.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/rotary.v",
+    "dir::src/hdl/rtl/wb_ddr_ctrl/wb_ddr.v",
+    "dir::src/hdl/rtl/wb_int_ctrl/wb_int_ctrl.v",
+    "dir::src/hdl/rtl/wb_ps2_keyboard/ps2_io_ctrl.v",
+    "dir::src/hdl/rtl/wb_ps2_keyboard/ps2_keyboard.v",
+    "dir::src/hdl/rtl/wb_ps2_keyboard/ps2_top.v",
+    "dir::src/hdl/rtl/wb_ps2_keyboard/ps2_translation_table.v",
+    "dir::src/hdl/rtl/wb_ps2_keyboard/ps2_wb_if.v",
+    "dir::src/hdl/rtl/wb_text_vga/fontmap_rom.v",
+    "dir::src/hdl/rtl/wb_text_vga/video_ram.v",
+    "dir::src/hdl/rtl/wb_text_vga/wb_text_vga.v",
+    "dir::src/asic_models/xilinx_clk_models.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/hdl/rtl/m1_core",
+    "dir::src/hdl/rtl/wb_ddr_ctrl",
+    "dir::src/hdl/rtl/wb_ps2_keyboard"
+  ],
+  "CLOCK_PORT": "sys_clock_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

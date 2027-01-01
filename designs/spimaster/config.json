@@ -1,0 +1,28 @@
+{
+  "DESIGN_NAME": "spiMaster",
+  "VERILOG_FILES": [
+    "dir::src/RTL/ctrlStsRegBI.v",
+    "dir::src/RTL/initSD.v",
+    "dir::src/RTL/readWriteSDBlock.v",
+    "dir::src/RTL/readWriteSPIWireData.v",
+    "dir::src/RTL/sendCmd.v",
+    "dir::src/RTL/sm_RxFifo.v",
+    "dir::src/RTL/sm_RxFifoBI.v",
+    "dir::src/RTL/sm_TxFifo.v",
+    "dir::src/RTL/sm_TxFifoBI.v",
+    "dir::src/RTL/sm_dpMem_dc.v",
+    "dir::src/RTL/sm_fifoRTL.v",
+    "dir::src/RTL/spiCtrl.v",
+    "dir::src/RTL/spiMaster.v",
+    "dir::src/RTL/spiMasterWishBoneBI.v",
+    "dir::src/RTL/spiTxRxData.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/RTL"
+  ],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

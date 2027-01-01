@@ -1,0 +1,20 @@
+{
+  "DESIGN_NAME": "atahost_top",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/ocidec-2/atahost_controller.v",
+    "dir::src/rtl/verilog/ocidec-2/atahost_pio_actrl.v",
+    "dir::src/rtl/verilog/ocidec-2/atahost_pio_tctrl.v",
+    "dir::src/rtl/verilog/ocidec-2/atahost_top.v",
+    "dir::src/rtl/verilog/ocidec-2/atahost_wb_slave.v",
+    "dir::src/rtl/verilog/ocidec-2/ro_cnt.v",
+    "dir::src/rtl/verilog/ocidec-2/ud_cnt.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog/ocidec-2"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

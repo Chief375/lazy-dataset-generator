@@ -1,0 +1,13 @@
+{
+  "DESIGN_NAME": "aes_192",
+  "VERILOG_FILES": [
+    "dir::src/rtl/aes_192.v",
+    "dir::src/rtl/round.v",
+    "dir::src/rtl/table.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

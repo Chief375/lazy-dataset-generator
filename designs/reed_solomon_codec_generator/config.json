@@ -1,0 +1,22 @@
+{
+  "DESIGN_NAME": "RsDecodeTop",
+  "VERILOG_FILES": [
+    "dir::src/example/rtl/RsDecodeChien.v",
+    "dir::src/example/rtl/RsDecodeDegree.v",
+    "dir::src/example/rtl/RsDecodeDelay.v",
+    "dir::src/example/rtl/RsDecodeDpRam.v",
+    "dir::src/example/rtl/RsDecodeErasure.v",
+    "dir::src/example/rtl/RsDecodeEuclide.v",
+    "dir::src/example/rtl/RsDecodeInv.v",
+    "dir::src/example/rtl/RsDecodeMult.v",
+    "dir::src/example/rtl/RsDecodePolymul.v",
+    "dir::src/example/rtl/RsDecodeShiftOmega.v",
+    "dir::src/example/rtl/RsDecodeSyndrome.v",
+    "dir::src/example/rtl/RsDecodeTop.v"
+  ],
+  "CLOCK_PORT": "CLK",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,20 @@
+{
+  "DESIGN_NAME": "motion_detection_top",
+  "VERILOG_FILES": [
+    "dir::src/ram_models/RAMB4_S16_S16.v",
+    "dir::src/macroblock_motion_detection/FrametoMacroBlock/FrametoMacroBlock.v",
+    "dir::src/macroblock_motion_detection/FrametoMacroBlock/motion_detection_top.v",
+    "dir::src/macroblock_motion_detection/HalfPel/HP_Block_Ram.v",
+    "dir::src/macroblock_motion_detection/HalfPel/HalfPel.v",
+    "dir::src/macroblock_motion_detection/MD_Block_Ram.v",
+    "dir::src/macroblock_motion_detection/MotionDetection.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/macroblock_motion_detection"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,22 @@
+{
+  "DESIGN_NAME": "mips_core",
+  "VERILOG_FILES": [
+    "dir::src/core/EXEC_stage.v",
+    "dir::src/core/RF_components.v",
+    "dir::src/core/RF_stage.v",
+    "dir::src/core/ctl_fsm.v",
+    "dir::src/core/decode_pipe.v",
+    "dir::src/core/forward.v",
+    "dir::src/core/mem_module.v",
+    "dir::src/core/mips_core.v",
+    "dir::src/core/ulit.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/core"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

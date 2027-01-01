@@ -1,0 +1,17 @@
+{
+  "DESIGN_NAME": "point_scalar_mult",
+  "VERILOG_FILES": [
+    "dir::src/rtl/ecg.v",
+    "dir::src/rtl/f3.v",
+    "dir::src/rtl/f3m.v",
+    "dir::src/rtl/fun.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,26 @@
+{
+  "DESIGN_NAME": "mc_top",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/mc_adr_sel.v",
+    "dir::src/rtl/verilog/mc_cs_rf.v",
+    "dir::src/rtl/verilog/mc_dp.v",
+    "dir::src/rtl/verilog/mc_incn_r.v",
+    "dir::src/rtl/verilog/mc_mem_if.v",
+    "dir::src/rtl/verilog/mc_obct.v",
+    "dir::src/rtl/verilog/mc_obct_top.v",
+    "dir::src/rtl/verilog/mc_rd_fifo.v",
+    "dir::src/rtl/verilog/mc_refresh.v",
+    "dir::src/rtl/verilog/mc_rf.v",
+    "dir::src/rtl/verilog/mc_timing.v",
+    "dir::src/rtl/verilog/mc_top.v",
+    "dir::src/rtl/verilog/mc_wb_if.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/verilog"
+  ],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

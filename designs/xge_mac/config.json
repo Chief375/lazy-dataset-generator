@@ -1,0 +1,33 @@
+{
+  "DESIGN_NAME": "xge_mac",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/fault_sm.v",
+    "dir::src/rtl/verilog/generic_fifo.v",
+    "dir::src/rtl/verilog/generic_fifo_ctrl.v",
+    "dir::src/rtl/verilog/generic_mem_medium.v",
+    "dir::src/rtl/verilog/generic_mem_small.v",
+    "dir::src/rtl/verilog/meta_sync.v",
+    "dir::src/rtl/verilog/meta_sync_single.v",
+    "dir::src/rtl/verilog/rx_data_fifo.v",
+    "dir::src/rtl/verilog/rx_dequeue.v",
+    "dir::src/rtl/verilog/rx_enqueue.v",
+    "dir::src/rtl/verilog/rx_hold_fifo.v",
+    "dir::src/rtl/verilog/sync_clk_core.v",
+    "dir::src/rtl/verilog/sync_clk_wb.v",
+    "dir::src/rtl/verilog/sync_clk_xgmii_tx.v",
+    "dir::src/rtl/verilog/tx_data_fifo.v",
+    "dir::src/rtl/verilog/tx_dequeue.v",
+    "dir::src/rtl/verilog/tx_enqueue.v",
+    "dir::src/rtl/verilog/tx_hold_fifo.v",
+    "dir::src/rtl/verilog/wishbone_if.v",
+    "dir::src/rtl/verilog/xge_mac.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/rtl/include"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

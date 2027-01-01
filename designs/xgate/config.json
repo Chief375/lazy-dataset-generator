@@ -1,0 +1,16 @@
+{
+  "DESIGN_NAME": "xgate_top",
+  "VERILOG_FILES": [
+    "dir::src/rtl/verilog/xgate_irq_encode.v",
+    "dir::src/rtl/verilog/xgate_regs.v",
+    "dir::src/rtl/verilog/xgate_risc.v",
+    "dir::src/rtl/verilog/xgate_top.v",
+    "dir::src/rtl/verilog/xgate_wbm_bus.v",
+    "dir::src/rtl/verilog/xgate_wbs_bus.v"
+  ],
+  "CLOCK_PORT": "risc_clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,22 @@
+{
+  "DESIGN_NAME": "USFFT64_2B",
+  "VERILOG_FILES": [
+    "dir::src/RTL/WROM64.v",
+    "dir::src/RTL/bufram64c1.v",
+    "dir::src/RTL/cnorm.v",
+    "dir::src/RTL/fft8.v",
+    "dir::src/RTL/mpu707.v",
+    "dir::src/RTL/ram2x64c_1.v",
+    "dir::src/RTL/ram64.v",
+    "dir::src/RTL/rotator64_v.v",
+    "dir::src/RTL/usfft64_2b.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/RTL"
+  ],
+  "CLOCK_PORT": "CLK",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,25 @@
+{
+  "DESIGN_NAME": "adbg_top",
+  "VERILOG_FILES": [
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_crc32.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_jsp_biu.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_jsp_module.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_or1k_biu.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_or1k_module.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_or1k_status_reg.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_top.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_wb_biu.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/adbg_wb_module.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/bytefifo.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/syncflop.v",
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog/syncreg.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/Hardware/adv_dbg_if/rtl/verilog"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

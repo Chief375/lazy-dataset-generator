@@ -1,0 +1,18 @@
+{
+  "DESIGN_NAME": "sxp",
+  "VERILOG_FILES": [
+    "dir::src/alu/src/alu_r.v",
+    "dir::src/fetch/src/fetch.v",
+    "dir::src/int_cont/src/int_cont.v",
+    "dir::src/ram/generic_dpram.v",
+    "dir::src/regf/src/mem_regf.v",
+    "dir::src/regf/src/regf_status.v",
+    "dir::src/regf/src/sync_regf.v",
+    "dir::src/src/sxp.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

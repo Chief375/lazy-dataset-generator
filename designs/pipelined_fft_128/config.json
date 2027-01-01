@@ -1,0 +1,29 @@
+{
+  "DESIGN_NAME": "FFT128",
+  "VERILOG_FILES": [
+    "dir::src/SRC/WROM128.v",
+    "dir::src/SRC/bufram128c.v",
+    "dir::src/SRC/bufram128c_1.v",
+    "dir::src/SRC/bufram128c_2.v",
+    "dir::src/SRC/cnorm_1.v",
+    "dir::src/SRC/cnorm_2.v",
+    "dir::src/SRC/fft128.v",
+    "dir::src/SRC/fft16.v",
+    "dir::src/SRC/fft8_3.v",
+    "dir::src/SRC/mpuc1307.v",
+    "dir::src/SRC/mpuc541.v",
+    "dir::src/SRC/mpuc707.v",
+    "dir::src/SRC/mpuc924_383.v",
+    "dir::src/SRC/ram128.v",
+    "dir::src/SRC/ram2x128.v",
+    "dir::src/SRC/rotator128_v.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/SRC"
+  ],
+  "CLOCK_PORT": "CLK",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

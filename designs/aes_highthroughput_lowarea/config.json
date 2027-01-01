@@ -1,0 +1,19 @@
+{
+  "DESIGN_NAME": "aes_top_example",
+  "VERILOG_FILES": [
+    "dir::src/verilog/rtl/aes.v",
+    "dir::src/verilog/rtl/aes_top_example.v",
+    "dir::src/verilog/rtl/inv_shift_rows.v",
+    "dir::src/verilog/rtl/key_exp.v",
+    "dir::src/verilog/rtl/mix_columns.v",
+    "dir::src/verilog/rtl/ram_16x64.v",
+    "dir::src/verilog/rtl/sbox.v",
+    "dir::src/verilog/rtl/shift_rows.v",
+    "dir::src/verilog/rtl/xram_16x64.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

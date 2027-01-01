@@ -1,0 +1,19 @@
+{
+  "DESIGN_NAME": "cpu",
+  "VERILOG_FILES": [
+    "dir::src/verilog/cpu.v",
+    "dir::src/verilog/datapath.v",
+    "dir::src/verilog/decode.v",
+    "dir::src/verilog/mem.v",
+    "dir::src/verilog/mult.v",
+    "dir::src/verilog/register.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/verilog"
+  ],
+  "CLOCK_PORT": "CLK",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

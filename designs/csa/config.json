@@ -1,0 +1,29 @@
+{
+  "DESIGN_NAME": "decrypt",
+  "VERILOG_FILES": [
+    "dir::src/rtl/block_decypher.v",
+    "dir::src/rtl/block_perm.v",
+    "dir::src/rtl/block_sbox.v",
+    "dir::src/rtl/decrypt.v",
+    "dir::src/rtl/key_perm.v",
+    "dir::src/rtl/key_schedule.v",
+    "dir::src/rtl/sbox1.v",
+    "dir::src/rtl/sbox2.v",
+    "dir::src/rtl/sbox3.v",
+    "dir::src/rtl/sbox4.v",
+    "dir::src/rtl/sbox5.v",
+    "dir::src/rtl/sbox6.v",
+    "dir::src/rtl/sbox7.v",
+    "dir::src/rtl/sboxes.v",
+    "dir::src/rtl/stream_8bytes.v",
+    "dir::src/rtl/stream_byte.v",
+    "dir::src/rtl/stream_cypher.v",
+    "dir::src/rtl/stream_iteration.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50,
+  "SYNTH_STRATEGY": "DELAY 0"
+}

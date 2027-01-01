@@ -1,0 +1,24 @@
+{
+  "DESIGN_NAME": "TopLevel",
+  "VERILOG_FILES": [
+    "dir::src/AdcDriver/d_Driver_ADC.v",
+    "dir::src/AdcDriver/d_Driver_ADCRamBuffer.v",
+    "dir::src/Mouse/d_DriverMouse.v",
+    "dir::src/SegDriver/d_HexSeg.v",
+    "dir::src/SegDriver/d_SegDriver.v",
+    "dir::src/UserInput/d_MouseInput.v",
+    "dir::src/UserInput/sub_UserBoxes.v",
+    "dir::src/UserInput/sub_UserLines.v",
+    "dir::src/VGA/CharDecode/d_CharDecode.v",
+    "dir::src/VGA/d_VGAdriver.v",
+    "dir::src/VGA/d_VgaRamBuffer.v",
+    "dir::src/asic_models/d_dcm_model.v",
+    "dir::src/asic_models/ramb16_s9_s9.v",
+    "dir::src/d_TopLevel.v"
+  ],
+  "CLOCK_PORT": "CLK_50MHZ_IN",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

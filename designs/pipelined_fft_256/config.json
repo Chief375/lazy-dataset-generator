@@ -1,0 +1,25 @@
+{
+  "DESIGN_NAME": "FFT256",
+  "VERILOG_FILES": [
+    "dir::src/SRC/WROM256.v",
+    "dir::src/SRC/bufram256c.v",
+    "dir::src/SRC/cnorm.v",
+    "dir::src/SRC/fft16.v",
+    "dir::src/SRC/fft256.v",
+    "dir::src/SRC/mpuc1307.v",
+    "dir::src/SRC/mpuc541.v",
+    "dir::src/SRC/mpuc707.v",
+    "dir::src/SRC/mpuc924_383.v",
+    "dir::src/SRC/ram256.v",
+    "dir::src/SRC/ram2x256.v",
+    "dir::src/SRC/rotator256_v.v"
+  ],
+  "CLOCK_PORT": "CLK",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50,
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/SRC"
+  ]
+}

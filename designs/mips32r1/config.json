@@ -1,0 +1,31 @@
+{
+  "DESIGN_NAME": "Processor",
+  "VERILOG_FILES": [
+    "dir::src/Common/Mux2.v",
+    "dir::src/Common/Mux4.v",
+    "dir::src/MIPS32/ALU.v",
+    "dir::src/MIPS32/Add.v",
+    "dir::src/MIPS32/CPZero.v",
+    "dir::src/MIPS32/Compare.v",
+    "dir::src/MIPS32/Control.v",
+    "dir::src/MIPS32/Divide.v",
+    "dir::src/MIPS32/EXMEM_Stage.v",
+    "dir::src/MIPS32/Hazard_Detection.v",
+    "dir::src/MIPS32/IDEX_Stage.v",
+    "dir::src/MIPS32/IFID_Stage.v",
+    "dir::src/MIPS32/MEMWB_Stage.v",
+    "dir::src/MIPS32/MemControl.v",
+    "dir::src/MIPS32/Processor.v",
+    "dir::src/MIPS32/Register.v",
+    "dir::src/MIPS32/RegisterFile.v",
+    "dir::src/MIPS32/TrapDetect.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::src/MIPS32"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

@@ -1,0 +1,24 @@
+{
+  "DESIGN_NAME": "warp",
+  "VERILOG_FILES": [
+    "dir::src/rtl/arbiter3.v",
+    "dir::src/rtl/boundarycheck.v",
+    "dir::src/rtl/bresenham.v",
+    "dir::src/rtl/decay.v",
+    "dir::src/rtl/divider10.v",
+    "dir::src/rtl/fetchmesh.v",
+    "dir::src/rtl/fetchsource.v",
+    "dir::src/rtl/pixeladdresses.v",
+    "dir::src/rtl/roundrobin3.v",
+    "dir::src/rtl/triangle.v",
+    "dir::src/rtl/triangleany.v",
+    "dir::src/rtl/warp.v",
+    "dir::src/rtl/warpreg.v",
+    "dir::src/rtl/writedest.v"
+  ],
+  "CLOCK_PORT": "wb_clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

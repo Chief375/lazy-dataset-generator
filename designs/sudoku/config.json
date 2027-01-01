@@ -1,0 +1,14 @@
+{
+  "DESIGN_NAME": "sudoku_search",
+  "VERILOG_FILES": [
+    "dir::src/rtl/minPiece.v",
+    "dir::src/rtl/piece.v",
+    "dir::src/rtl/sudoku.v",
+    "dir::src/rtl/sudoku_search.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}
