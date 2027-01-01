@@ -15,6 +15,8 @@ CLOCK_PERIOD: tuple[float, float] = (20.0, 50.0)
 CORE_UTIL: tuple[float, float] = (20.0, 55.0)
 DENSITY: tuple[float, float] = (35.0, 85.0)
 FANOUT: tuple[int, int] = (4, 16)
+# Designs with so many IO pins that a dense die is too small to fit them
+MAX_CORE_UTIL: dict[str, float] = {"wb_conmax": 22.0}   # 2546 IO pins
 STRATEGIES: list[str] = ["AREA 0", "AREA 1", "AREA 2", "AREA 3", "DELAY 0", "DELAY 1", "DELAY 2", "DELAY 3", "DELAY 4"]
 
 
@@ -37,7 +39,8 @@ def sweep_parameter_variations(base: dict[str, Any], design_dir: Path) -> dict[s
     # Die size: relative, so the die grows with the design
     config["FP_SIZING"] = "relative"
     config.pop("DIE_AREA", None)
-    config["FP_CORE_UTIL"] = round(random.uniform(*CORE_UTIL), 1)
+    high: float = MAX_CORE_UTIL.get(design_dir.name, CORE_UTIL[1])
+    config["FP_CORE_UTIL"] = round(random.uniform(CORE_UTIL[0], high), 1)
 
     config["CLOCK_PERIOD"] = round(random.uniform(*CLOCK_PERIOD), 1)
     config["MAX_FANOUT_CONSTRAINT"] = random.randint(*FANOUT)
@@ -60,4 +63,7 @@ def sweep_parameter_variations(base: dict[str, Any], design_dir: Path) -> dict[s
     # OpenROAD on congested runs (GRT-0183 heap underflow). Antennas don't
     # matter for the heatmaps.
     config["RUN_ANTENNA_REPAIR"] = False
+    # Post-CTS timing repair only adds hold buffers, a small change to the
+    # placement, and takes hours on the big designs
+    config["RUN_POST_CTS_RESIZER_TIMING"] = False
     return config

@@ -96,7 +96,7 @@ Same ranges as the EDABench sweep script (`sweep.py`):
 
 | Setting | Range |
 |---|---|
-| `FP_CORE_UTIL` (die size, relative) | 20 – 55 % |
+| `FP_CORE_UTIL` (die size, relative) | 20 – 55 % (wb_conmax 20 – 22 %, it has 2546 IO pins) |
 | `CLOCK_PERIOD` | 20 – 50 ns |
 | `PL_TARGET_DENSITY_PCT` | 35 – 85 %, always at least core util + 10 |
 | `MAX_FANOUT_CONSTRAINT` | 4 – 16 |
@@ -107,6 +107,8 @@ Same ranges as the EDABench sweep script (`sweep.py`):
 needs most, so LibreLane doesn't stop when global routing finds congestion.
 `RUN_ANTENNA_REPAIR` is always off: it sometimes crashes OpenROAD on congested
 runs, and antennas don't matter for the heatmaps.
+`RUN_POST_CTS_RESIZER_TIMING` is always off: it only adds hold buffers and
+took over an hour on the big designs.
 
 The flow stops just before detailed routing. The Routing heatmap is drawn
 from the global routing data, so it is exactly the same after detailed routing
