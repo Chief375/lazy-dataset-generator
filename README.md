@@ -205,23 +205,36 @@ column of `dataset/runs.csv`.
 
 | Design | Category | Cell area (mm²) | Routing map size (55% → 20% util) | Bigger than 256x256 |
 |---|---|---:|---|---|
-| opb_vga_char_display_nodac | video | 2.26 | 298 – 491 px | always |
-| sudoku | applications | 2.14 | 290 – 478 px | always |
-| pipelined_fft_256 | dsp | 1.90 | 274 – 451 px | always |
-| alternascope | video | 1.76 | 264 – 434 px | always |
-| m1_core | soc | 1.68 | 258 – 424 px | always |
-| nova | codecs | 1.62 | 253 – 417 px | when FP_CORE_UTIL < 54% |
-| pipelined_fft_128 | dsp | 1.57 | 249 – 410 px | when FP_CORE_UTIL < 52% |
-| viterb_encoder_and_decoder | codecs | 1.44 | 239 – 393 px | when FP_CORE_UTIL < 48% |
-| ram_wb | memory | 1.32 | 229 – 376 px | when FP_CORE_UTIL < 44% |
-| tiny_aes | crypto | 1.14 | 213 – 351 px | when FP_CORE_UTIL < 38% |
-| aes-128_pipelined_encryption | crypto | 1.13 | 213 – 350 px | when FP_CORE_UTIL < 38% |
-| djpeg | codecs | 1.05 | 204 – 336 px | when FP_CORE_UTIL < 35% |
-| xge_mac | comms | 0.97 | 197 – 324 px | when FP_CORE_UTIL < 33% |
-| aemb | soc | 0.90 | 190 – 312 px | when FP_CORE_UTIL < 30% |
-| pipelined_fft_64 | dsp | 0.78 | 177 – 291 px | when FP_CORE_UTIL < 26% |
-| vga_lcd | video | 0.72 | 170 – 279 px | when FP_CORE_UTIL < 24% |
-| macroblock_motion_detection | video | 0.63 | 159 – 261 px | when FP_CORE_UTIL < 21% |
+| opb_vga_char_display_nodac | video | 2.26 | 357 – 589 px | always |
+| sudoku | applications | 2.14 | 348 – 574 px | always |
+| pipelined_fft_256 | dsp | 1.90 | 329 – 542 px | always |
+| alternascope | video | 1.76 | 316 – 521 px | always |
+| m1_core | soc | 1.68 | 309 – 509 px | always |
+| nova | codecs | 1.62 | 304 – 500 px | always |
+| pipelined_fft_128 | dsp | 1.57 | 299 – 492 px | always |
+| viterb_encoder_and_decoder | codecs | 1.44 | 286 – 472 px | always |
+| ram_wb | memory | 1.32 | 274 – 451 px | always |
+| tiny_aes | crypto | 1.14 | 256 – 421 px | when FP_CORE_UTIL < 55% |
+| aes-128_pipelined_encryption | crypto | 1.13 | 255 – 420 px | when FP_CORE_UTIL < 55% |
+| djpeg | codecs | 1.05 | 245 – 403 px | when FP_CORE_UTIL < 51% |
+| xge_mac | comms | 0.97 | 237 – 389 px | when FP_CORE_UTIL < 47% |
+| aemb | soc | 0.90 | 228 – 375 px | when FP_CORE_UTIL < 44% |
+| pipelined_fft_64 | dsp | 0.78 | 213 – 349 px | when FP_CORE_UTIL < 38% |
+| vga_lcd | video | 0.72 | 204 – 334 px | when FP_CORE_UTIL < 35% |
+| macroblock_motion_detection | video | 0.63 | 191 – 313 px | when FP_CORE_UTIL < 31% |
+| cryptosorter | crypto | 0.59 | 185 – 304 px | when FP_CORE_UTIL < 29% |
+| ethmac10g | comms | 0.54 | 177 – 290 px | when FP_CORE_UTIL < 26% |
+| reed_solomon_codec_generator | codecs | 0.53 | 176 – 288 px | when FP_CORE_UTIL < 26% |
+| csa | applications | 0.52 | 175 – 287 px | when FP_CORE_UTIL < 26% |
+| video_systems | video | 0.50 | 172 – 282 px | when FP_CORE_UTIL < 25% |
+| des | crypto | 0.49 | 169 – 277 px | when FP_CORE_UTIL < 24% |
+| ecg | dsp | 0.48 | 168 – 275 px | when FP_CORE_UTIL < 24% |
+| ethmac | comms | 0.46 | 165 – 270 px | when FP_CORE_UTIL < 23% |
+| double_fpu | dsp | 0.42 | 158 – 259 px | when FP_CORE_UTIL < 21% |
+
+The sizes are estimates from the cell area after synthesis, checked against
+the first runs (placement adds buffers, so dies are ~20% wider than the
+synthesis area alone suggests). All the other designs always fit.
 
 ## Adding a design
 
